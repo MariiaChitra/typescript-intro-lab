@@ -1,0 +1,6 @@
+node_modules/
+dist/
+/.idea/modules.xml
+/.idea/typescript-intro-lab.iml
+/.idea/vcs.xml
+/.idea/.gitignore
